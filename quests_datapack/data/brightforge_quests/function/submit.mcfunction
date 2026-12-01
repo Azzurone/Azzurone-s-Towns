@@ -1,0 +1,3 @@
+execute if score @s bfq_active matches 1..5 run tellraw @s {"text":"Your minimum build time has not finished yet.","color":"red"}
+execute if score @s bfq_active matches 6 run tellraw @a {"text":"[BrightForge Quests] A player has submitted a building quest. A moderator must inspect the build and issue the reward manually.","color":"gold"}
+execute unless score @s bfq_active matches 6 run tellraw @s {"text":"No building quest is ready to submit.","color":"red"}
