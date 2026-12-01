@@ -9,6 +9,7 @@ scoreboard players add @a bfq_oak 0
 scoreboard players add @a bfq_wheat 0
 scoreboard players add @a bfq_zombie 0
 scoreboard players add @a bfq_claimed 0
+scoreboard players add @a bfq_build 0
 execute as @a[scores={bfq_menu=1..}] run function brightforge_quests:menu
 execute as @a[scores={bfq_accept=1}] run function brightforge_quests:accept_daily
 execute as @a[scores={bfq_accept=2}] run function brightforge_quests:accept_easy
@@ -26,4 +27,4 @@ execute as @a[scores={bfq_active=1..5,bfq_timer=1..}] run scoreboard players rem
 execute as @a[scores={bfq_active=1..5,bfq_timer=0}] run function brightforge_quests:timer_finished
 execute as @a[scores={bfq_active=7..9}] run function brightforge_quests:check_daily
 execute as @a[scores={bfq_day=1..}] run scoreboard players remove @s bfq_day 1
-execute as @a[scores={bfq_day=0,bfq_claimed=0,bfq_active=0}] run function brightforge_quests:daily_refresh
+execute as @a[scores={bfq_day=0,bfq_active=0}] run function brightforge_quests:daily_refresh
