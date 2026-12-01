@@ -1,0 +1,22 @@
+name: Package BrightForge Quests Datapack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate metadata
+        run: python -c "import json; d=json.load(open('quests_datapack/pack.mcmeta')); assert d['pack']['min_format']==121 and d['pack']['max_format']==121"
+      - name: Package datapack
+        run: cd quests_datapack && zip -r ../BrightForgeQuests-Datapack.zip .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BrightForgeQuests-Datapack
+          path: BrightForgeQuests-Datapack.zip
