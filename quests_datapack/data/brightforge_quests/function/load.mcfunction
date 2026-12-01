@@ -5,6 +5,7 @@ scoreboard objectives add bfq_reroll trigger
 scoreboard objectives add bfq_active dummy
 scoreboard objectives add bfq_timer dummy
 scoreboard objectives add bfq_type dummy
+scoreboard objectives add bfq_build dummy
 scoreboard objectives add bfq_goal dummy
 scoreboard objectives add bfq_progress dummy
 scoreboard objectives add bfq_base dummy
