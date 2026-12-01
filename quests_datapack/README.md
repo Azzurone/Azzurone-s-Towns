@@ -1,19 +1,30 @@
-# BrightForge Quests prototype
+# BrightForge Quests — development build
 
-This is a separate Java datapack for BrightForge SMP.
+Separate Java datapack for BrightForge SMP.
 
 ## Included
-- Clickable chat menu for ordinary players.
-- Five building-job tiers with minimum timers: 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours.
-- One active building job per player.
-- Submission unlocks only after the minimum timer.
-- Submission is announced for moderator review. After checking the build and manually issuing its reward, an operator can reset the player's job with /execute as PLAYER run function brightforge_quests:reset_job.
+- Clickable chat menu; ordinary players interact using trigger buttons and do not need OP.
+- One daily random challenge per player, chosen from: collect 32 Oak Logs, collect 24 Wheat, or defeat 8 Zombies.
+- Daily challenge rotates after 24 hours of that player's active server tick time.
+- Manual daily reroll costs 5 diamonds.
+- Automatic daily rewards: Oak Logs = 8 emeralds + 8 oak logs; Wheat = 12 bones + 8 bread; Zombies = 12 redstone + 6 emeralds.
+- Five building jobs with minimum times of 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours.
+- Building jobs require moderator review; timer unlocks submission but does not auto-complete the build.
+- Moderator approval gives difficulty-based material rewards; rejection clears the pending job.
 
-## Not implemented yet
-Daily quest selection and 24-hour rotations, diamond rerolls, collection quests, mob-hunting quests, automatic progress, moderator approval commands and automatic rewards are not included in this prototype. Building verification is manual because vanilla datapacks cannot reliably judge the quality or completion of a structure.
+## Moderator commands
+Replace PLAYER with the player's exact username:
+- Approve: `/execute as PLAYER run function brightforge_quests:approve_build`
+- Reject: `/execute as PLAYER run function brightforge_quests:reject_build`
 
-## Timer behaviour
-The timer uses server ticks at 20 ticks per second. It pauses whenever the world stops ticking, so time spent while an empty server is paused may not count.
+## Important limitations
+- Development build; it has not yet been tested on the live server.
+- One quest at a time per player.
+- Daily timer counts loaded-player ticks and pauses while the player is offline.
+- Building verification is manual.
+- Requested 1–2% progressive difficulty scaling is not yet implemented.
+- Scoreboard objective creation may print already-exists warnings on reload.
+- Function and statistic criteria still require in-game validation on the target server version.
 
 ## Install
-Put the ZIP contents in the active world's datapacks folder, restart or run reload as an operator, then use /trigger bfq_menu set 1. The clickable menu options do not require operator permissions.
+Use the GitHub Actions artifact named `BrightForgeQuests-Datapack`. Upload the ZIP contents (with `pack.mcmeta` and `data/` at the ZIP root) into the active world's `datapacks` folder. Restart or run `/reload` as an operator. Players open the menu with `/trigger bfq_menu set 1` or a clickable menu message.
