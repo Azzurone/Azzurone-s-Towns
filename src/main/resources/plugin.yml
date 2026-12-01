@@ -1,0 +1,11 @@
+name: BrightForgeTowns
+version: '${version}'
+main: com.brightforge.towns.BrightForgeTowns
+api-version: '26.3'
+description: Cosmetic town and community tags for BrightForge SMP.
+author: BrightForge
+commands:
+  town:
+    description: Create and manage your town.
+    usage: /town
+    aliases: [towns]
