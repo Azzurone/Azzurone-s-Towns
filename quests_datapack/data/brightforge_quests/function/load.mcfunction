@@ -11,6 +11,10 @@ scoreboard objectives add bfq_progress dummy
 scoreboard objectives add bfq_base dummy
 scoreboard objectives add bfq_day dummy
 scoreboard objectives add bfq_claimed dummy
+scoreboard objectives add bfq_level dummy
+scoreboard objectives add bfq_scale dummy
+scoreboard objectives add bfq_const dummy
+scoreboard players set #100 bfq_const 100
 scoreboard objectives add bfq_oak minecraft.picked_up:minecraft.oak_log
 scoreboard objectives add bfq_wheat minecraft.picked_up:minecraft.wheat
 scoreboard objectives add bfq_zombie minecraft.killed:minecraft.zombie
