@@ -3,10 +3,11 @@
 Separate Java datapack for BrightForge SMP.
 
 ## Included
-- Clickable chat menu; ordinary players interact using trigger buttons and do not need OP.
-- One daily random challenge per player, chosen from: collect 32 Oak Logs, collect 24 Wheat, or defeat 8 Zombies.
+- Clickable chat menu; ordinary players use trigger buttons and do not need OP.
+- One random daily challenge per player: collect Oak Logs, collect Wheat, or defeat Zombies.
 - Daily challenge rotates after 24 hours of that player's active server tick time.
 - Manual daily reroll costs 5 diamonds.
+- Daily targets increase by 1% per completed daily challenge (rounded up).
 - Automatic daily rewards: Oak Logs = 8 emeralds + 8 oak logs; Wheat = 12 bones + 8 bread; Zombies = 12 redstone + 6 emeralds.
 - Five building jobs with minimum times of 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours.
 - Building jobs require moderator review; timer unlocks submission but does not auto-complete the build.
@@ -22,7 +23,7 @@ Replace PLAYER with the player's exact username:
 - One quest at a time per player.
 - Daily timer counts loaded-player ticks and pauses while the player is offline.
 - Building verification is manual.
-- Requested 1–2% progressive difficulty scaling is not yet implemented.
+- Daily targets scale by 1% per completed daily quest; building job times and tiers remain fixed.
 - Scoreboard objective creation may print already-exists warnings on reload.
 - Function and statistic criteria still require in-game validation on the target server version.
 
