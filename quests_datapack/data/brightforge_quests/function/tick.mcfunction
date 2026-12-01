@@ -1,3 +1,5 @@
+scoreboard players add @a bfq_active 0
+scoreboard players add @a bfq_timer 0
 scoreboard players enable @a bfq_menu
 scoreboard players enable @a bfq_accept
 scoreboard players enable @a bfq_submit
