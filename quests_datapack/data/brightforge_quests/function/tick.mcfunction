@@ -14,5 +14,4 @@ scoreboard players set @a bfq_menu 0
 scoreboard players set @a bfq_accept 0
 scoreboard players set @a bfq_submit 0
 execute as @a[scores={bfq_active=1..5,bfq_timer=1..}] run scoreboard players remove @s bfq_timer 1
-execute as @a[scores={bfq_active=1..5,bfq_timer=0}] run scoreboard players set @s bfq_active 6
-execute as @a[scores={bfq_active=6,bfq_timer=0}] run tellraw @s {"text":"[BrightForge Quests] Minimum build time finished! Open the menu and submit your build for moderator review.","color":"green"}
+execute as @a[scores={bfq_active=1..5,bfq_timer=0}] run function brightforge_quests:timer_finished
