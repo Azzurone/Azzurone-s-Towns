@@ -3,7 +3,6 @@ package com.brightforge.towns;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.Bukkit;
-import org.bukkit.ChatColor;
 import org.bukkit.OfflinePlayer;
 import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.YamlConfiguration;
@@ -142,7 +141,7 @@ public final class BrightForgeTowns extends JavaPlugin implements Listener {
         Team team = scoreboard.getTeam(teamName);
         if (team == null) team = scoreboard.registerNewTeam(teamName);
         team.prefix(Component.text("[" + town.name() + "] ").color(town.color()));
-        team.color(ChatColor.valueOf(town.color().toString().toUpperCase(Locale.ROOT)));
+        team.color(town.color());
         team.addEntry(player.getName());
         player.playerListName(Component.text("[" + town.name() + "] ", town.color())
                 .append(Component.text(player.getName())));
