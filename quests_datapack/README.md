@@ -7,7 +7,7 @@ This is a separate Java datapack for BrightForge SMP.
 - Five building-job tiers with minimum timers: 30 minutes, 2 hours, 6 hours, 12 hours and 24 hours.
 - One active building job per player.
 - Submission unlocks only after the minimum timer.
-- Submission is announced for moderator review.
+- Submission is announced for moderator review. After checking the build and manually issuing its reward, an operator can reset the player's job with /execute as PLAYER run function brightforge_quests:reset_job.
 
 ## Not implemented yet
 Daily quest selection and 24-hour rotations, diamond rerolls, collection quests, mob-hunting quests, automatic progress, moderator approval commands and automatic rewards are not included in this prototype. Building verification is manual because vanilla datapacks cannot reliably judge the quality or completion of a structure.
