@@ -35,7 +35,7 @@ for path in data.rglob("*.mcfunction"):
 
 for path in data.rglob("*.mcfunction"):
     content = path.read_text(encoding="utf-8")
-    for namespace, name in re.findall(r"\\bfunction\\s+([a-z0-9_.-]+):([a-z0-9_./-]+)", content):
+    for namespace, name in re.findall(r"\bfunction\s+([a-z0-9_.-]+):([a-z0-9_./-]+)", content):
         target = f"{namespace}:{name}"
         if target not in functions:
             errors.append(f"{path} references missing function {target}")
@@ -46,7 +46,7 @@ for tag in ("load", "tick"):
         errors.append(f"Missing function tag: {tag_path}")
 
 if errors:
-    print("\\n".join(errors))
+    print("\n".join(errors))
     sys.exit(1)
 
 print(f"Validated metadata, JSON and function references. Found {len(functions)} functions.")
