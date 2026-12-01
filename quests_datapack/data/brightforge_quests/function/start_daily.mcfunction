@@ -10,6 +10,6 @@ scoreboard players operation @s bfq_goal *= @s bfq_scale
 scoreboard players add @s bfq_goal 99
 scoreboard players operation @s bfq_goal /= #100 bfq_const
 scoreboard players operation @s bfq_active = @s bfq_type
-execute if score @s bfq_type matches 7 run tellraw @s {"text":"Accepted: collect your scaled Oak Log target. Progress is automatic.","color":"green"}
-execute if score @s bfq_type matches 8 run tellraw @s {"text":"Accepted: collect your scaled Wheat target. Progress is automatic.","color":"green"}
-execute if score @s bfq_type matches 9 run tellraw @s {"text":"Accepted: defeat your scaled Zombie target. Progress is automatic.","color":"green"}
+execute if score @s bfq_type matches 7 run tellraw @s [{"text":"Accepted: collect "},{"score":{"name":"@s","objective":"bfq_goal"}},{"text":" Oak Logs. Progress is automatic."}]
+execute if score @s bfq_type matches 8 run tellraw @s [{"text":"Accepted: collect "},{"score":{"name":"@s","objective":"bfq_goal"}},{"text":" Wheat. Progress is automatic."}]
+execute if score @s bfq_type matches 9 run tellraw @s [{"text":"Accepted: defeat "},{"score":{"name":"@s","objective":"bfq_goal"}},{"text":" Zombies. Progress is automatic."}]
