@@ -5,6 +5,7 @@ scoreboard objectives add bf_accept trigger
 scoreboard objectives add bf_leave trigger
 scoreboard objectives add bf_town dummy
 scoreboard objectives add bf_open dummy
+scoreboard objectives add bf_exists dummy
 
 team add BF_Town1
 team add BF_Town2
@@ -34,12 +35,20 @@ team modify BF_Town7 color yellow
 team modify BF_Town8 color dark_aqua
 
 scoreboard players set #open1 bf_open 0
+scoreboard players set #created1 bf_exists 0
 scoreboard players set #open2 bf_open 0
+scoreboard players set #created2 bf_exists 0
 scoreboard players set #open3 bf_open 0
+scoreboard players set #created3 bf_exists 0
 scoreboard players set #open4 bf_open 0
+scoreboard players set #created4 bf_exists 0
 scoreboard players set #open5 bf_open 0
+scoreboard players set #created5 bf_exists 0
 scoreboard players set #open6 bf_open 0
+scoreboard players set #created6 bf_exists 0
 scoreboard players set #open7 bf_open 0
+scoreboard players set #created7 bf_exists 0
 scoreboard players set #open8 bf_open 0
+scoreboard players set #created8 bf_exists 0
 
 tellraw @a {"text":"[BrightForge Towns] Loaded. Use /function brightforge:help","color":"gold"}
