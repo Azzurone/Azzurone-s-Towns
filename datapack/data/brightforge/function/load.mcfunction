@@ -34,21 +34,21 @@ team modify BF_Town6 color blue
 team modify BF_Town7 color yellow
 team modify BF_Town8 color dark_aqua
 
-scoreboard players set #open1 bf_open 0
-scoreboard players set #created1 bf_exists 0
-scoreboard players set #open2 bf_open 0
-scoreboard players set #created2 bf_exists 0
-scoreboard players set #open3 bf_open 0
-scoreboard players set #created3 bf_exists 0
-scoreboard players set #open4 bf_open 0
-scoreboard players set #created4 bf_exists 0
-scoreboard players set #open5 bf_open 0
-scoreboard players set #created5 bf_exists 0
-scoreboard players set #open6 bf_open 0
-scoreboard players set #created6 bf_exists 0
-scoreboard players set #open7 bf_open 0
-scoreboard players set #created7 bf_exists 0
-scoreboard players set #open8 bf_open 0
-scoreboard players set #created8 bf_exists 0
+scoreboard players add #open1 bf_open 0
+scoreboard players add #created1 bf_exists 0
+scoreboard players add #open2 bf_open 0
+scoreboard players add #created2 bf_exists 0
+scoreboard players add #open3 bf_open 0
+scoreboard players add #created3 bf_exists 0
+scoreboard players add #open4 bf_open 0
+scoreboard players add #created4 bf_exists 0
+scoreboard players add #open5 bf_open 0
+scoreboard players add #created5 bf_exists 0
+scoreboard players add #open6 bf_open 0
+scoreboard players add #created6 bf_exists 0
+scoreboard players add #open7 bf_open 0
+scoreboard players add #created7 bf_exists 0
+scoreboard players add #open8 bf_open 0
+scoreboard players add #created8 bf_exists 0
 
 tellraw @a {"text":"[BrightForge Towns] Loaded. Use /function brightforge:help","color":"gold"}
