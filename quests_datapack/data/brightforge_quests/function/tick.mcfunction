@@ -10,6 +10,7 @@ scoreboard players add @a bfq_wheat 0
 scoreboard players add @a bfq_zombie 0
 scoreboard players add @a bfq_claimed 0
 scoreboard players add @a bfq_build 0
+scoreboard players add @a bfq_level 0
 execute as @a[scores={bfq_menu=1..}] run function brightforge_quests:menu
 execute as @a[scores={bfq_accept=1}] run function brightforge_quests:accept_daily
 execute as @a[scores={bfq_accept=2}] run function brightforge_quests:accept_easy
