@@ -1,8 +1,8 @@
 tellraw @s {"text":"=== BRIGHTFORGE QUESTS ===","color":"gold","bold":true}
 tellraw @s {"text":"Your daily challenge (changes every 24 hours):","color":"gray"}
-execute if score @s bfq_type matches 7 run tellraw @s {"text":"[DAILY] Collect 32+ Oak Logs - reward: 8 emeralds + 8 oak logs","color":"green","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 1"}}
-execute if score @s bfq_type matches 8 run tellraw @s {"text":"[DAILY] Collect 24+ Wheat - reward: 12 bones + 8 bread","color":"yellow","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 1"}}
-execute if score @s bfq_type matches 9 run tellraw @s {"text":"[DAILY] Defeat 8+ Zombies - reward: 12 redstone + 6 emeralds","color":"gold","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 1"}}
+execute if score @s bfq_type matches 7 run tellraw @s {"text":"[DAILY] Collect your Oak Log target - reward: 8 emeralds + 8 oak logs","color":"green","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 1"}}
+execute if score @s bfq_type matches 8 run tellraw @s {"text":"[DAILY] Collect your Wheat target - reward: 12 bones + 8 bread","color":"yellow","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 1"}}
+execute if score @s bfq_type matches 9 run tellraw @s {"text":"[DAILY] Defeat your Zombie target - reward: 12 redstone + 6 emeralds","color":"gold","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 1"}}
 tellraw @s {"text":"[EASY] Starter Hut - 30 min minimum - moderator review","color":"green","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 2"}}
 tellraw @s {"text":"[NORMAL] Farmhouse - 2 hours minimum - moderator review","color":"yellow","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 3"}}
 tellraw @s {"text":"[HARD] Medieval House - 6 hours minimum - moderator review","color":"gold","clickEvent":{"action":"run_command","value":"/trigger bfq_accept set 4"}}
