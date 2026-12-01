@@ -12,9 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate metadata
-        run: python -c "import json; d=json.load(open('quests_datapack/pack.mcmeta')); assert d['pack']['min_format']==121 and d['pack']['max_format']==121"
-      - name: Package datapack
+      - name: Validate datapack JSON and function references
+        run: python .github/scripts/validate_quests.py
+      - name: Package datapack with correct ZIP root
         run: cd quests_datapack && zip -r ../BrightForgeQuests-Datapack.zip .
       - uses: actions/upload-artifact@v4
         with:
